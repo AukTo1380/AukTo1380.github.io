@@ -85,8 +85,9 @@ footer { padding-top: 32px; padding-bottom: 48px; color: var(--muted); border-to
   <section id="open-source">
     <h2>Open source</h2>
     <ul class="libs">
-      <li><a href="https://github.com/AukTo1380/afn-format">afn-format</a><p>Afghan afghani (AFN) money formatting without floating-point errors.</p></li>
-      <li><a href="https://github.com/AukTo1380/jalali-date-lite">jalali-date-lite</a><p>Jalali (Solar Hijri) date converter with Afghan month names.</p></li>
+      <li><a href="https://github.com/AukTo1380/shop-microservices">shop-microservices</a><p>Shop backend with two services, Django with PostgreSQL and Node.js with MongoDB, running in Docker. It never oversells, and a double click never creates two orders.</p></li>
+      <li><a href="https://github.com/AukTo1380/afn-format">afn-format</a><p>Format and read Afghan afghani (AFN) amounts without floating-point errors.</p></li>
+      <li><a href="https://github.com/AukTo1380/jalali-date-lite">jalali-date-lite</a><p>Convert and read Jalali (Solar Hijri) dates, with Afghan month names.</p></li>
       <li><a href="https://github.com/AukTo1380/persian-digits">persian-digits</a><p>Persian and Dari digit conversion and thousand separators.</p></li>
     </ul>
   </section>
@@ -102,9 +103,32 @@ footer { padding-top: 32px; padding-bottom: 48px; color: var(--muted); border-to
       <dt>Architecture</dt><dd>REST APIs, microservices, multi-tenant SaaS</dd>
     </dl>
   </section>
+
+  <section id="contact" hidden>
+    <h2>Contact</h2>
+    <div class="actions" id="contact-links"></div>
+  </section>
 </main>
 <footer>Hussain, Kabul · <a href="https://github.com/AukTo1380">github.com/AukTo1380</a></footer>
 
+<script>
+// ===== CONTACT: fill in the values you want to show. Empty ones stay hidden. Everything here is public. =====
+const CONTACT = {
+  telegram: '',  // username without @, e.g. 'my_name'
+  whatsapp: '',  // international number, digits only, e.g. '93700000000'
+  email: '',     // e.g. 'me@example.com'
+  linkedin: '',  // the part after linkedin.com/in/
+};
+(() => {
+  const links = { telegram: ['Telegram', 'https://t.me/'], whatsapp: ['WhatsApp', 'https://wa.me/'], email: ['Email', 'mailto:'], linkedin: ['LinkedIn', 'https://www.linkedin.com/in/'] };
+  const add = (box, text, href) => { const a = document.createElement('a'); a.className = 'btn'; a.textContent = text; a.href = href; box.append(a); };
+  const filled = Object.keys(links).filter((k) => CONTACT[k].trim());
+  if (!filled.length) return;
+  for (const k of filled) add(document.getElementById('contact-links'), links[k][0], links[k][1] + CONTACT[k].trim());
+  document.getElementById('contact').hidden = false;
+  add(document.querySelector('.hero .actions'), 'Contact me', '#contact');
+})();
+</script>
 <script>
 (() => {
   const netC = document.getElementById('net'), spC = document.getElementById('spider');
