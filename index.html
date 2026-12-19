@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hussain · Full-Stack Developer</title>
+<meta name="description" content="Hussain, full-stack developer in Kabul. Web apps, backends, mobile, AI and bots for real businesses.">
+<meta property="og:title" content="Hussain · Full-Stack Developer">
+<meta property="og:description" content="Web apps, backends, mobile, AI and bots for real businesses.">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d1117'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial' font-weight='800' font-size='20' fill='%2358a6ff'%3EH%3C/text%3E%3C/svg%3E">
+<style>
+:root { color-scheme: dark; --bg: #0d1117; --text: #e6edf3; --muted: #a3adb8; --line: #2b3442; --accent: #58a6ff; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+#net { z-index: 0; }
+#spider { z-index: 2; }
+main, footer { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; padding: 0 24px; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+.hero { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+h1 { margin: 0; font-size: clamp(3.2rem, 12vw, 7rem); line-height: 1; letter-spacing: -.03em; }
+.role { margin: 18px 0 0; font-size: clamp(1.2rem, 3.4vw, 1.7rem); color: var(--accent); }
+.lead { max-width: 34em; margin: 14px 0 32px; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { padding: 11px 22px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--text); text-decoration: none; font-weight: 600; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #0d1117; }
+.btn:hover { border-color: var(--accent); }
+section { padding: 72px 0; }
+h2 { margin: 0 0 24px; font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.2; letter-spacing: -.01em; }
+h3 { margin: 0 0 4px; font-size: 1.08rem; }
+p { margin: 0; }
+.services { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 28px 36px; }
+.services p, .libs p, .note { color: var(--muted); }
+.feature { border-left: 3px solid var(--accent); padding-left: 20px; margin-bottom: 24px; }
+.feature p { color: var(--muted); max-width: 42em; }
+.libs { list-style: none; margin: 0; padding: 0; }
+.libs li { padding: 18px 0; border-top: 1px solid var(--line); }
+.libs a { font-weight: 600; font-size: 1.08rem; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 10px 28px; margin: 0; }
+dt { color: var(--muted); } dd { margin: 0; }
+footer { padding-top: 32px; padding-bottom: 48px; color: var(--muted); border-top: 1px solid var(--line); }
+@media (max-width: 520px) { dl { grid-template-columns: 1fr; gap: 2px; } dd { margin-bottom: 12px; } section { padding: 52px 0; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<canvas id="spider" aria-hidden="true"></canvas>
+<main>
+  <div class="hero">
+    <h1>Hussain</h1>
+    <p class="role">Full-stack developer in Kabul, Afghanistan</p>
+    <p class="lead">I build management systems, web and mobile apps, AI tools and bots for real businesses, from the first sketch to deployment.</p>
+    <div class="actions">
+      <a class="btn primary" href="#services">See what I build</a>
+      <a class="btn" href="https://github.com/AukTo1380">GitHub profile</a>
+    </div>
+  </div>
+
+  <section id="services">
+    <h2>What I can build for you</h2>
+    <div class="services">
+      <div><h3>Web apps and dashboards</h3><p>Admin panels, customer portals, reports and landing pages.</p></div>
+      <div><h3>Backends and APIs</h3><p>REST APIs, authentication, roles and permissions.</p></div>
+      <div><h3>Mobile apps</h3><p>Android and iOS apps for shops, delivery and services.</p></div>
+      <div><h3>AI and automation</h3><p>Chatbots, assistants over your own documents, smart search.</p></div>
+      <div><h3>Telegram and WhatsApp bots</h3><p>Orders, notifications, reminders and customer support.</p></div>
+      <div><h3>E-commerce and POS</h3><p>Online shops, cashier screens, stock and invoices.</p></div>
+      <div><h3>Hardware integration</h3><p>Fingerprint devices, barcode and receipt printers.</p></div>
+      <div><h3>Persian and Dari interfaces</h3><p>Right-to-left layouts, Jalali calendar, Afghan month names.</p></div>
+      <div><h3>Deployment</h3><p>Docker, AWS, Nginx, CI/CD and backups.</p></div>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Systems I have built</h2>
+    <div class="feature"><h3>Gym and club management</h3><p>One platform for many clubs: members, fees, lockers, shop, canteen, finance and fingerprint access. Built with Django REST, React and PostgreSQL.</p></div>
+    <p>Also: printing press, online shop, pack delivery, restaurant and company stock systems.</p>
+    <p class="note">Client work is private, so this code is not public.</p>
+  </section>
+
+  <section id="open-source">
+    <h2>Open source</h2>
+    <ul class="libs">
+      <li><a href="https://github.com/AukTo1380/afn-format">afn-format</a><p>Afghan afghani (AFN) money formatting without floating-point errors.</p></li>
+      <li><a href="https://github.com/AukTo1380/jalali-date-lite">jalali-date-lite</a><p>Jalali (Solar Hijri) date converter with Afghan month names.</p></li>
+      <li><a href="https://github.com/AukTo1380/persian-digits">persian-digits</a><p>Persian and Dari digit conversion and thousand separators.</p></li>
+    </ul>
+  </section>
+
+  <section id="stack">
+    <h2>Tech stack</h2>
+    <dl>
+      <dt>Languages</dt><dd>Python, JavaScript, TypeScript</dd>
+      <dt>Frontend</dt><dd>React, Next.js, Vite, Redux, Tailwind CSS</dd>
+      <dt>Backend</dt><dd>Django, Django REST, Node.js</dd>
+      <dt>Databases</dt><dd>PostgreSQL, MongoDB</dd>
+      <dt>DevOps and cloud</dt><dd>Docker, AWS, Nginx, GitHub Actions</dd>
+      <dt>Architecture</dt><dd>REST APIs, microservices, multi-tenant SaaS</dd>
+    </dl>
+  </section>
+</main>
+<footer>Hussain, Kabul · <a href="https://github.com/AukTo1380">github.com/AukTo1380</a></footer>
+
+<script>
+(() => {
+  const netC = document.getElementById('net'), spC = document.getElementById('spider');
+  const net = netC.getContext('2d'), sp = spC.getContext('2d');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const rand = (a, b) => a + Math.random() * (b - a);
+  let W = 0, H = 0, nodes = [], scale = 1;
+  const mouse = { x: 0, y: 0, at: -1e9 };
+  const goal = { x: 0, y: 0, next: 0 };
+
+  function resize() {
+    const oldW = W;
+    const dpr = Math.min(devicePixelRatio || 1, 2);
+    W = innerWidth; H = innerHeight; scale = W < 600 ? 0.8 : 1.25;
+    for (const [c, g] of [[netC, net], [spC, sp]]) { c.width = W * dpr; c.height = H * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0); }
+    if (oldW !== W) { // ignore height-only changes (mobile address bar)
+      const n = Math.min(120, Math.round(W * H / 11000));
+      nodes = Array.from({ length: n }, () => ({ x: rand(0, W), y: rand(0, H), vx: rand(-9, 9), vy: rand(-9, 9), r: rand(1.5, 3.6) }));
+    }
+    if (still) drawNet(0, 0);
+  }
+
+  function drawNet(dt, t) {
+    net.clearRect(0, 0, W, H);
+    const hue = 212 + Math.sin(t / 9) * 55; // slow colour drift
+    const max = 175;
+    for (const n of nodes) {
+      n.x += n.vx * dt; n.y += n.vy * dt;
+      if (n.x < 0 || n.x > W) { n.vx *= -1; n.x = Math.max(0, Math.min(W, n.x)); }
+      if (n.y < 0 || n.y > H) { n.vy *= -1; n.y = Math.max(0, Math.min(H, n.y)); }
+    }
+    net.lineWidth = 1.3;
+    for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++) {
+      const a = nodes[i], b = nodes[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (d > max) continue;
+      const near = Math.max(0, 1 - Math.hypot((a.x + b.x) / 2 - spider.x, (a.y + b.y) / 2 - spider.y) / 260);
+      net.strokeStyle = `hsla(${hue},80%,66%,${(1 - d / max) * (0.36 + near * 0.5)})`;
+      net.beginPath(); net.moveTo(a.x, a.y); net.lineTo(b.x, b.y); net.stroke();
+    }
+    net.fillStyle = `hsla(${hue},85%,72%,.65)`;
+    for (const n of nodes) { net.beginPath(); net.arc(n.x, n.y, n.r, 0, 7); net.fill(); }
+  }
+
+  // Spider: each foot stays planted until the body moves too far, then it steps.
+  const spider = { x: -60, y: 200, a: 0, v: 0, legs: [] };
+  const REST = [[0.62, 66], [1.22, 60], [1.86, 60], [2.5, 70]];
+  for (const side of [-1, 1]) REST.forEach(([ang, reach], i) => spider.legs.push({ side, ang, reach, group: (i + (side > 0 ? 1 : 0)) % 2, hip: 7 - i * 4.5, x: -60, y: 200, p: 1, fx: 0, fy: 0, tx: 0, ty: 0 }));
+
+  function home(l, lead) {
+    const a = spider.a + l.side * l.ang, r = l.reach * scale;
+    return [spider.x + Math.cos(a) * r + Math.cos(spider.a) * lead, spider.y + Math.sin(a) * r + Math.sin(spider.a) * lead];
+  }
+
+  function moveSpider(dt, now) {
+    let tx, ty, stop;
+    if (now - mouse.at < 5000) { tx = mouse.x; ty = mouse.y; stop = 80 * scale; } // keeps a distance from the cursor
+    else {
+      if (now > goal.next) { goal.x = rand(W * 0.1, W * 0.9); goal.y = rand(H * 0.12, H * 0.88); goal.next = now + rand(3500, 7000); }
+      tx = goal.x; ty = goal.y; stop = 12;
+    }
+    const dx = tx - spider.x, dy = ty - spider.y, d = Math.hypot(dx, dy);
+    const want = d > stop ? Math.min(460, (d - stop) * 2.4) * scale : 0;
+    spider.v += (want - spider.v) * Math.min(1, dt * 7);
+    if (d > 4 && want > 2) {
+      const diff = Math.atan2(Math.sin(Math.atan2(dy, dx) - spider.a), Math.cos(Math.atan2(dy, dx) - spider.a));
+      spider.a += diff * Math.min(1, dt * 6);
+    }
+    spider.x += Math.cos(spider.a) * spider.v * dt; spider.y += Math.sin(spider.a) * spider.v * dt;
+
+    const busy = [0, 1].map((g) => spider.legs.some((l) => l.group === g && l.p < 1));
+    for (const l of spider.legs) {
+      const [hx, hy] = home(l, 0), off = Math.hypot(l.x - hx, l.y - hy);
+      if (l.p >= 1) {
+        if (off > 260) { l.x = hx; l.y = hy; }
+        else if (off > 24 * scale && (!busy[1 - l.group] || off > 62 * scale)) {
+          [l.tx, l.ty] = home(l, Math.min(30, spider.v * 0.09)); l.fx = l.x; l.fy = l.y; l.p = 0; busy[l.group] = true;
+        }
+      } else {
+        l.p = Math.min(1, l.p + dt / Math.max(0.07, 0.17 - spider.v * 0.00022));
+        const e = l.p * l.p * (3 - 2 * l.p);
+        l.x = l.fx + (l.tx - l.fx) * e; l.y = l.fy + (l.ty - l.fy) * e;
+      }
+    }
+  }
+
+  function drawSpider(t) {
+    sp.clearRect(0, 0, W, H);
+    const hue = 212 + Math.sin(t / 9) * 55, c = Math.cos(spider.a), s = Math.sin(spider.a);
+    sp.lineCap = sp.lineJoin = 'round';
+    for (const l of spider.legs) {
+      const ox = l.hip * scale, oy = l.side * 4 * scale;
+      const hx = spider.x + c * ox - s * oy, hy = spider.y + s * ox + c * oy;
+      const dx = l.x - hx, dy = l.y - hy, d = Math.hypot(dx, dy) || 1, seg = 44 * scale;
+      const bend = Math.sqrt(Math.max(0, seg * seg - d * d / 4)) * 0.8;
+      const dir = l.side * (l.ang < 1.57 ? -1 : 1); // knees point away from the middle
+      const kx = hx + dx / 2 - dy / d * bend * dir, ky = hy + dy / 2 + dx / d * bend * dir;
+      const lift = l.p < 1 ? Math.sin(l.p * Math.PI) : 0;
+      sp.strokeStyle = '#dbe4ee'; sp.lineWidth = (2.3 + lift * 0.5) * scale;
+      sp.beginPath(); sp.moveTo(hx, hy); sp.lineTo(kx, ky); sp.stroke();
+      sp.lineWidth = 1.4 * scale; sp.beginPath(); sp.moveTo(kx, ky); sp.lineTo(l.x, l.y); sp.stroke();
+    }
+    sp.save(); sp.translate(spider.x, spider.y); sp.rotate(spider.a); sp.scale(scale, scale);
+    sp.fillStyle = `hsl(${hue},80%,62%)`; sp.strokeStyle = '#dbe4ee'; sp.lineWidth = 1;
+    sp.beginPath(); sp.ellipse(-16, 0, 14, 10, 0, 0, 7); sp.fill(); sp.stroke();
+    sp.fillStyle = 'rgba(13,17,23,.6)'; sp.beginPath(); sp.moveTo(-24, 0); sp.lineTo(-16, -4); sp.lineTo(-8, 0); sp.lineTo(-16, 4); sp.fill();
+    sp.fillStyle = '#dbe4ee'; sp.beginPath(); sp.ellipse(2, 0, 7.5, 6, 0, 0, 7); sp.fill();
+    sp.fillStyle = '#f85149'; for (const y of [-2.2, 2.2]) { sp.beginPath(); sp.arc(7, y, 1.4, 0, 7); sp.fill(); }
+    sp.restore();
+  }
+
+  addEventListener('resize', resize);
+  resize();
+  if (still) return; // reduced motion: static network, no spider
+
+  addEventListener('pointermove', (e) => { mouse.x = e.clientX; mouse.y = e.clientY; mouse.at = performance.now(); }, { passive: true });
+  addEventListener('pointerdown', (e) => { mouse.x = e.clientX; mouse.y = e.clientY; mouse.at = performance.now(); }, { passive: true });
+  let lastY = scrollY;
+  addEventListener('scroll', () => { // the spider stands on the page, so scrolling carries it and it runs back
+    const dy = scrollY - lastY; lastY = scrollY;
+    const ny = Math.max(-110, Math.min(H + 110, spider.y - dy)), m = ny - spider.y;
+    spider.y = ny;
+    for (const l of spider.legs) { l.y += m; l.fy += m; l.ty += m; }
+  }, { passive: true });
+
+  for (const l of spider.legs) [l.x, l.y] = home(l, 0);
+  let last = performance.now();
+  requestAnimationFrame(function frame(now) {
+    const dt = Math.min(0.04, Math.max(0, (now - last) / 1000)); last = now;
+    moveSpider(dt, now); drawNet(dt, now / 1000); drawSpider(now / 1000);
+    requestAnimationFrame(frame);
+  });
+})();
+</script>
+</body>
+</html>
